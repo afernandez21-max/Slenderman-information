@@ -1,0 +1,253 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTO EL SENEAL - Archivo de Avistamientos</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --panel-color: #141414;
+            --accent-color: #8b0000;
+            --text-color: #dcdcdc;
+            --muted-text: #888888;
+        }
+
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+
+        header {
+            background-color: #000;
+            border-bottom: 2px solid var(--accent-color);
+            padding: 20px;
+            text-align: center;
+        }
+
+
+        header h1 {
+            color: var(--accent-color);
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+        }
+
+
+        header p {
+            color: var(--muted-text);
+            margin: 5px 0 0 0;
+            font-size: 0.9rem;
+        }
+
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        main, sidebar {
+            background-color: var(--panel-color);
+            padding: 20px;
+            border: 1px solid #222;
+        }
+
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 1px solid var(--accent-color);
+            padding-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+
+        .image-placeholder {
+            background-color: #222;
+            border: 2px dashed #444;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--muted-text);
+            margin: 15px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+
+        /* Puedes reemplazar el texto de abajo poniendo la ruta de tus imágenes en el atributo src de una etiqueta img real si lo deseas */
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+
+        .alert-box {
+            background-color: rgba(139, 0, 0, 0.1);
+            border-left: 4px solid var(--accent-color);
+            padding: 15px;
+            margin: 20px 0;
+            font-size: 0.9rem;
+        }
+
+
+        .victim-card {
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+        }
+
+
+        .victim-card:last-child {
+            border-bottom: none;
+        }
+
+
+        .victim-number {
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+
+        .victim-meta {
+            color: var(--muted-text);
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+        }
+
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--muted-text);
+            font-size: 0.8rem;
+            border-top: 1px solid #222;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <header>
+        <h1>Slenderman Database</h1>
+        <p>Servidor de Acceso Restringido // Archivo no oficial de desapariciones encubiertas</p>
+    </header>
+
+
+    <div class="container">
+        
+        <!-- COLUMNA PRINCIPAL: INFORMACIÓN Y ARCHIVOS -->
+        <main>
+            <section>
+                <h2>Análisis del Fenómeno: El Ente de Rostro Vacío</h2>
+                <p>Las primeras referencias modernas estructuradas datan de mediados de 2009, expandiéndose rápidamente a través de redes globales y servidores cifrados. Los informes describen una entidad de morfología marcadamente anómala: una estatura estimada entre los 2.40 y los 3.10 metros, extremidades desproporcionadamente largas y la aparente capacidad de desplegar apéndices similares a tentáculos desde su región dorsal.</p>
+                
+                <!-- ESPACIO PARA TU PRIMERA IMAGEN DE RODAJE -->
+                <div class="image-placeholder">
+                    [Insertar Imagen 1: Captura de bosque o silueta de Slenderman en rodaje]<br>
+                    (Para usar una imagen real, reemplaza este bloque por &lt;img src="tu-foto1.jpg"&gt;)
+                </div>
+
+
+                <p>El rasgo más perturbador y constante en los testimonios recopilados por los investigadores independientes es la ausencia absoluta de rasgos faciales. No posee ojos, nariz ni boca visibles, presentándose como una superficie lisa, pálida y carente de expresión. Viste un traje formal oscuro, lo que sugiere un intento de camuflaje en entornos urbanos o una manifestación física adaptada a la psique humana contemporánea.</p>
+            </section>
+
+
+            <section>
+                <h2>Patrón de Comportamiento y Síntomas</h2>
+                <p>A diferencia de otras anomalías biológicas o apariciones folclóricas, este ser opera bajo un ciclo de acecho prolongado. Las víctimas potenciales reportan experimentar el denominado "Mal de Slender" semanas antes de su desaparición definitiva. Los síntomas clínicos documentados en diarios recuperados incluyen:</p>
+                <ul>
+                    <li>Paranoia aguda y sensación constante de ser observado.</li>
+                    <li>Hemorragias nasales espontáneas y tos crónica con trazas de sangre.</li>
+                    <li>Pérdidas de memoria a corto plazo y episodios de desorientación espacial.</li>
+                    <li>Averías masivas en dispositivos electrónicos cercanos (pérdida de señal, estática de audio, distorsión de video).</li>
+                </ul>
+
+
+                <div class="alert-box">
+                    <strong>ADVERTENCIA DEL INVESTIGADOR:</strong> El análisis directo de cintas magnéticas u archivos de video digitales donde se presume su presencia acelera los síntomas de paranoia en el observador. Proceda bajo su propio riesgo.
+                </div>
+            </section>
+
+
+            <section>
+                <h2>Entorno de Caza Favorito</h2>
+                <p>La entidad muestra una preferencia estadística alarmante por zonas boscosas densas, parques nacionales abandonados y estructuras industriales en decadencia. Estos entornos le permiten mimetizarse eficazmente con la verticalidad de los árboles, utilizando las sombras y la niebla para emboscar a sus objetivos sin dejar rastro biológico, huellas dactilares ni signos de lucha física en el área.</p>
+                
+                <!-- ESPACIO PARA TU SEGUNDA IMAGEN DE RODAJE -->
+                <div class="image-placeholder">
+                    [Insertar Imagen 2: Locación del mediometraje / Evidencia digital]<br>
+                    (Para usar una imagen real, reemplaza este bloque por &lt;img src="tu-foto2.jpg"&gt;)
+                </div>
+            </section>
+        </main>
+
+
+        <!-- COLUMNA LATERAL: EXPEDIENTES DE VÍCTIMAS -->
+        <sidebar>
+            <h2>Casos Documentados</h2>
+            <p style="font-size: 0.85rem; color: var(--muted-text);">Última actualización de expedientes: Hace 48 horas.</p>
+
+
+            <div class="victim-card">
+                <span class="victim-number">Caso #001: Thomas Durant</span>
+                <div class="victim-meta">Fecha: 14/10/1989 | Lugar: Bosque de Blackwood</div>
+                <p style="font-size: 0.9rem; margin: 5px 0;">Desapareció tras salir a acampar solo. Su cámara fotográfica fue hallada tres meses después en el interior de un tronco hueco. La última toma muestra una figura delgada entre los pinos.</p>
+            </div>
+
+
+            <div class="victim-card">
+                <span class="victim-number">Caso #002: Amber Larson</span>
+                <div class="victim-meta">Fecha: 03/05/1997 | Lugar: Suburbios de Ohio</div>
+                <p style="font-size: 0.9rem; margin: 5px 0;">La menor reportaba "un hombre muy alto en la ventana" en sus dibujos escolares. Desapareció de su habitación en un segundo piso sin que se forzaran puertas ni ventanas.</p>
+            </div>
+
+
+            <div class="victim-card">
+                <span class="victim-number">Caso #003: David Vance (Periodista)</span>
+                <div class="victim-meta">Fecha: 11/11/2004 | Lugar: Central Eléctrica Abandonada</div>
+                <p style="font-size: 0.9rem; margin: 5px 0;">Investigaba una serie de mitos locales para un diario independiente. Su auto fue encontrado encendido a un lado de la carretera con todas sus notas quemadas en el asiento del copiloto.</p>
+            </div>
+
+
+            <div class="victim-card">
+                <span class="victim-number">Caso #004: Jessica Martínez</span>
+                <div class="victim-meta">Fecha: 22/08/2012 | Lugar: Reserva Natural Green Valley</div>
+                <p style="font-size: 0.9rem; margin: 5px 0;">Guardabosques experimentada. Desapareció durante una patrulla de rutina. Su radio de frecuencias emitió estática continua y sonidos de interferencia metálica durante 14 minutos antes de apagarse.</p>
+            </div>
+
+
+            <div class="victim-card">
+                <span class="victim-number">Caso #005: Marcus Thorne</span>
+                <div class="victim-meta">Fecha: 09/01/2019 | Lugar: Archivos Municipales (Sótano)</div>
+                <p style="font-size: 0.9rem; margin: 5px 0;">Historiador que recopilaba grabados del siglo XVI relacionados con "Der Großmann" (El hombre grande). Las cámaras de seguridad del edificio sufrieron un apagón generalizado a las 03:14 AM.</p>
+            </div>
+        </sidebar>
+
+
+    </div>
+
+
+    <footer>
+        <p>SISTEMA DE MONITOREO CRÍTICO - SI ENCUENTRAS LAS NOTAS, NO LAS LEAS EN VOZ ALTA</p>
